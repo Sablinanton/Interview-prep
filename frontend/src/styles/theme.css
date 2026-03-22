@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: light;
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --container-width: 1224px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+  --color-bg-top: #fbf2e8;
+  --color-bg-bottom: #f1e2d4;
+  --color-panel: rgba(255, 251, 246, 0.88);
+  --color-panel-strong: #fffaf5;
+  --color-panel-muted: rgba(249, 241, 231, 0.82);
+  --color-border: rgba(104, 70, 52, 0.14);
+  --color-border-strong: rgba(104, 70, 52, 0.22);
+  --color-text: #261813;
+  --color-text-soft: #705b50;
+  --color-accent: #b5623d;
+  --color-accent-dark: #91472b;
+  --color-accent-soft: #f3d9c9;
+  --color-danger: #ab3741;
+  --color-danger-soft: rgba(171, 55, 65, 0.12);
+  --color-success-soft: #dfeedd;
+  --color-info-soft: #d8ecf3;
+  --shadow-panel: 0 24px 70px rgba(96, 63, 46, 0.13);
+  --shadow-button: 0 16px 30px rgba(181, 98, 61, 0.24);
+}

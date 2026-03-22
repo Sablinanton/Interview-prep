@@ -1,0 +1,9 @@
+.card {
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  min-height: 220px;
+  justify-content: center;
+}

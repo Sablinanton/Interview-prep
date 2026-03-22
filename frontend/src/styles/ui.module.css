@@ -1,0 +1,238 @@
+.panel {
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: blur(18px);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-accent-dark);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.pageTitle {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.bodyText {
+  margin: 0;
+  color: var(--color-text-soft);
+  line-height: 1.65;
+}
+
+.metaText {
+  margin: 0;
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.fieldLabel {
+  color: var(--color-text-soft);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  color: var(--color-text);
+  background: var(--color-panel-strong);
+  border: 1px solid rgba(104, 70, 52, 0.12);
+  border-radius: var(--radius-md);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.input,
+.select {
+  min-height: 52px;
+  padding: 0 var(--space-4);
+}
+
+.textarea {
+  min-height: 152px;
+  padding: var(--space-4);
+  resize: vertical;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(112, 91, 80, 0.72);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  outline: none;
+  border-color: rgba(181, 98, 61, 0.42);
+  box-shadow: 0 0 0 4px rgba(181, 98, 61, 0.12);
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 var(--space-5);
+  border-radius: 999px;
+  font-weight: 800;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+  cursor: pointer;
+}
+
+.primaryButton {
+  color: #fff8f2;
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-dark) 100%);
+  box-shadow: var(--shadow-button);
+}
+
+.secondaryButton {
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid var(--color-border-strong);
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  transform: translateY(-1px);
+}
+
+.primaryButton:disabled,
+.secondaryButton:disabled {
+  opacity: 0.56;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.error {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  color: #7d2028;
+  background: var(--color-danger-soft);
+  border: 1px solid rgba(171, 55, 65, 0.16);
+  border-radius: var(--radius-md);
+  line-height: 1.5;
+}
+
+.helperPill,
+.countBadge,
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.helperPill {
+  min-height: 32px;
+  padding: 0 var(--space-3);
+  color: var(--color-accent-dark);
+  background: rgba(181, 98, 61, 0.12);
+}
+
+.countBadge {
+  min-width: 56px;
+  min-height: 42px;
+  padding: 0 var(--space-4);
+  color: var(--color-accent-dark);
+  background: var(--color-accent-soft);
+}
+
+.statusBadge {
+  min-height: 34px;
+  padding: 0 var(--space-4);
+}
+
+.statusNew {
+  color: #7c4a0c;
+  background: #f6dfb8;
+}
+
+.statusLearning {
+  color: #205966;
+  background: var(--color-info-soft);
+}
+
+.statusReviewed {
+  color: #2b623d;
+  background: var(--color-success-soft);
+}
+
+.loadingPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-height: 220px;
+  padding: var(--space-8);
+  text-align: center;
+}
+
+.spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid rgba(181, 98, 61, 0.16);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.stateShell {
+  width: min(var(--container-width), calc(100% - 32px));
+  margin: 0 auto;
+  padding: var(--space-10) 0 var(--space-12);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.log
+*.tmp
+*.temp
+*.tsbuildinfo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
